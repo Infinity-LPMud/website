@@ -7,13 +7,11 @@ const { breadCrumbs, title } = Astro.props;
 ---
 
 <nav class="archive-breadcrumb">
-  {
-    breadCrumbs.map((breadCrumb) => (
-      <>
-        <a href={breadCrumb.href}>{breadCrumb.label}</a>
-        <span style="color: #ffff00;"> &gt;&gt; </span>
-      </>
-    ))
-  }
+  {breadCrumbs.map((breadCrumb) => (
+    <>
+      <a href={breadCrumb.href}>{breadCrumb.label}</a>
+      <span style="color: #ffff00;"> &gt;&gt; </span>
+    </>
+  ))}
   <span style="color: #00ffff; font-weight: bold;">{title}</span>
 </nav>

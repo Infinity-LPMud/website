@@ -34,29 +34,25 @@ const images = getImagesByUser(username!);
     <p class="text-xl">
       <a href="/gallery/">&larr; Back to Gallery</a>
     </p>
-    {
-      user && (
-        <p class="text-xl">
-          Location:{" "}
-          <a href={`/gallery/location/${locationSlug(user.location)}`}>
-            {user.location}
-          </a>
-        </p>
-      )
-    }
+    {user && (
+      <p class="text-xl">
+        Location:{" "}
+        <a href={`/gallery/location/${locationSlug(user.location)}`}>
+          {user.location}
+        </a>
+      </p>
+    )}
   </div>
 
   <div class="page-section-wrapper reveal">
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-      {
-        images.map((img) => (
-          <GalleryThumbnail
-            slug={img.slug}
-            filename={img.filename}
-            caption={img.caption}
-          />
-        ))
-      }
+      {images.map((img) => (
+        <GalleryThumbnail
+          slug={img.slug}
+          filename={img.filename}
+          caption={img.caption}
+        />
+      ))}
     </div>
   </div>
 </InfinityMainLayout>

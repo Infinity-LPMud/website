@@ -16,19 +16,17 @@ const sizeProps =
 
 <div class="page-section-wrapper reveal">
   {title && <h2 class="header-style section-header">{title}</h2>}
-  {
-    img && (
-      <div class="mb-1 w-full">
-        <Picture
-          src={img.src}
-          alt={img.alt}
-          class="mx-auto"
-          {...sizeProps}
-          loading={loading}
-        />
-      </div>
-    )
-  }
+  {img && (
+    <div class="mb-1 w-full">
+      <Picture
+        src={img.src}
+        alt={img.alt}
+        class="mx-auto"
+        {...sizeProps}
+        loading={loading}
+      />
+    </div>
+  )}
 
   <p class="text-xl">
     <slot />

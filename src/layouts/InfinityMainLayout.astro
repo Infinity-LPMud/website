@@ -35,7 +35,12 @@ const { title, description, noindex, nofollow } = Astro.props;
       type="image/webp"
     />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    <SEOHead title={title} description={description} noindex={noindex} nofollow={nofollow} />
+    <SEOHead
+      title={title}
+      description={description}
+      noindex={noindex}
+      nofollow={nofollow}
+    />
   </head>
   <body class="min-h-screen bg-[#0a0a12]">
     <!-- Ambient arcane glow -->
@@ -54,14 +59,14 @@ const { title, description, noindex, nofollow } = Astro.props;
 
     <script>
       const toggleButton = document.querySelector<HTMLButtonElement>(
-        '[data-collapse-toggle="navbar-cta"]'
+        '[data-collapse-toggle="navbar-cta"]',
       );
 
       if (toggleButton) {
         toggleButton.addEventListener("click", () => {
           const targetId = toggleButton.dataset.collapseToggle as string;
           const targetElement = document.getElementById(
-            targetId
+            targetId,
           ) as HTMLElement;
 
           if (targetElement) {
@@ -69,7 +74,7 @@ const { title, description, noindex, nofollow } = Astro.props;
             targetElement.classList.toggle("hidden");
             toggleButton.setAttribute(
               "aria-expanded",
-              isHidden ? "true" : "false"
+              isHidden ? "true" : "false",
             );
           }
         });
@@ -82,7 +87,7 @@ const { title, description, noindex, nofollow } = Astro.props;
           const hamburgerSvg = hamburgerElement as SVGElement;
           hamburgerSvg.setAttribute(
             "aria-hidden",
-            window.innerWidth < 768 ? "false" : "true"
+            window.innerWidth < 768 ? "false" : "true",
           );
         } else {
           console.error('Element with ID "hamburger" is not an SVG element.');
@@ -102,7 +107,7 @@ const { title, description, noindex, nofollow } = Astro.props;
             }
           });
         },
-        { threshold: 0.1, rootMargin: "0px 0px -50px 0px" }
+        { threshold: 0.1, rootMargin: "0px 0px -50px 0px" },
       );
       revealElements.forEach((el) => {
         el.classList.add("js-reveal-init");

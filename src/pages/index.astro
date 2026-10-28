@@ -12,26 +12,30 @@ import FrontPageTopPlayer from "../components/FrontPageTopPlayer.astro";
 ---
 
 <InfinityMainLayout description="Infinity is a free, multi-player, text-based adventure game (MUD) full of mind-bending quests and epic battles. Running since 1992. No download required.">
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebSite",
-        "name": "Infinity LPMud",
-        "url": "https://www.infinitymud.com/",
-        "description": "A free, multi-player, text-based adventure game full of mind-bending quests and epic battles."
-      },
-      {
-        "@type": "Organization",
-        "name": "Infinity LPMud",
-        "url": "https://www.infinitymud.com/",
-        "logo": "https://www.infinitymud.com/assets/logo.png",
-        "foundingDate": "1992",
-        "description": "Infinity MUD is a free text-based multiplayer adventure game running since 1992."
-      }
-    ]
-  })} />
-
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          name: "Infinity LPMud",
+          url: "https://www.infinitymud.com/",
+          description:
+            "A free, multi-player, text-based adventure game full of mind-bending quests and epic battles.",
+        },
+        {
+          "@type": "Organization",
+          name: "Infinity LPMud",
+          url: "https://www.infinitymud.com/",
+          logo: "https://www.infinitymud.com/assets/logo.png",
+          foundingDate: "1992",
+          description:
+            "Infinity MUD is a free text-based multiplayer adventure game running since 1992.",
+        },
+      ],
+    })}
+  />
   <!-- Hero Section -->
   <div class="text-center mb-4">
     <div class="mx-auto z-10 w-full md:w-3/5 mt-6 animate-fade-in">
@@ -44,39 +48,57 @@ import FrontPageTopPlayer from "../components/FrontPageTopPlayer.astro";
       />
     </div>
 
-    <h1 class="header-style page-header" style="animation: slide-up 0.8s ease-out 0.2s both;">Greetings, Brave Adventurer</h1>
+    <h1
+      class="header-style page-header"
+      style="animation: slide-up 0.8s ease-out 0.2s both;"
+    >
+      Greetings, Brave Adventurer
+    </h1>
 
-    <p class="text-xl max-w-2xl mx-auto" style="animation: slide-up 0.8s ease-out 0.4s both;">
+    <p
+      class="text-xl max-w-2xl mx-auto"
+      style="animation: slide-up 0.8s ease-out 0.4s both;"
+    >
       Are you ready for a journey beyond the ordinary? An adventure that
       transcends the realms of imagination and challenges the limits of your
       creativity? Look no further, for Infinity MUD awaits you!
     </p>
 
     <!-- Terminal-style prompt -->
-    <div class="mt-8 mb-4 font-mono text-sm md:text-base text-left max-w-md mx-auto bg-[rgba(0,0,0,0.4)] border border-[rgba(212,162,78,0.2)] rounded p-4" style="animation: slide-up 0.8s ease-out 0.6s both;">
+    <div
+      class="mt-8 mb-4 font-mono text-sm md:text-base text-left max-w-md mx-auto bg-[rgba(0,0,0,0.4)] border border-[rgba(212,162,78,0.2)] rounded p-4"
+      style="animation: slide-up 0.8s ease-out 0.6s both;"
+    >
       <div class="text-[#8a7a6a]">$ telnet infinitymud.com 4242</div>
       <div class="text-[#4a9a4a] mt-1">Connected to Infinity LPMud.</div>
-      <div class="text-[#c8b89a] mt-1">Welcome, adventurer. Your quest begins now.</div>
+      <div class="text-[#c8b89a] mt-1">
+        Welcome, adventurer. Your quest begins now.
+      </div>
       <div class="text-[#d4a24e] mt-1 animate-flicker">&gt; _</div>
     </div>
 
     <div style="animation: slide-up 0.8s ease-out 0.8s both;">
-      <a href="https://www.infinitymud.com/play" class="play-btn text-lg" target="_blank">
+      <a
+        href="https://www.infinitymud.com/play"
+        class="play-btn text-lg"
+        target="_blank"
+      >
         Start Your Adventure
       </a>
     </div>
   </div>
 
   <div class="ornate-divider" aria-hidden="true">
-    <span class="text-[#d4a24e] text-xs tracking-[0.3em] font-medieval">INFINITY</span>
+    <span class="text-[#d4a24e] text-xs tracking-[0.3em] font-medieval">
+      INFINITY
+    </span>
   </div>
 
+  {/* prettier-ignore */}
   <PageSection>
     Infinity is a free, multi-player, text-based adventure game full of
     mind-bending quests and epic battles. No download required -
-    <a style="font-weight:bold" href="https://www.infinitymud.com/play"
-      >Start Your Adventure Now</a
-    >.
+    <a style="font-weight:bold" href="https://www.infinitymud.com/play">Start Your Adventure Now</a>.
   </PageSection>
 
   <FrontPageTopPlayer />
@@ -112,12 +134,11 @@ import FrontPageTopPlayer from "../components/FrontPageTopPlayer.astro";
     prowess but by the acuity of your intellect and the decisions you make.
   </PageSection>
 
+  {/* prettier-ignore */}
   <PageSection>
     Do you have what it takes to defeat the legendary Demon King? Can you obtain
     the Monk's powerful Katana?
-    <a style="font-weight:bold" href="https://www.infinitymud.com/play"
-      >Glory awaits you in Infinity</a
-    >.
+    <a style="font-weight:bold" href="https://www.infinitymud.com/play">Glory awaits you in Infinity</a>.
   </PageSection>
 
   <PageSection title="Guilds" img={{ src: dragonBattle, alt: "Dragon Image" }}>
@@ -131,44 +152,42 @@ import FrontPageTopPlayer from "../components/FrontPageTopPlayer.astro";
     Legion of the Eternal Blades stands ready, honing combat skills and forging
     legendary weapons. Delve into the arcane mysteries of the Blood Clan of the
     Phoenix, mastering the ancient arts of magic and manipulation. With a
-    variety of <a href="/guilds">guilds</a> to choose from, each providing a specialized
-    and immersive experience, Infinity MUD ensures that every adventurer finds a
-    unique path to follow, shaping their journey and interactions within this dynamic
-    and ever-expanding universe.
+    variety of <a href="/guilds">guilds</a> to choose from, each providing a
+    specialized and immersive experience, Infinity MUD ensures that every
+    adventurer finds a unique path to follow, shaping their journey and
+    interactions within this dynamic and ever-expanding universe.
   </PageSection>
 
   <PageSection
     title="How To Play"
     img={{ src: clientUse, alt: "User Playing Infinity" }}
   >
-    Infinity MUD is free to play. To start your adventure, our <a
-      href="https://www.infinitymud.com/play/">user-friendly web client</a
-    >
+    Infinity MUD is free to play. To start your adventure, our{" "}
+    <a href="https://www.infinitymud.com/play/">user-friendly web client</a>
     offers instant access - no downloads, no installs.
   </PageSection>
   <PageSection>
-    The Infinity MUD web client features a built in game map and is <a
-      href="https://www.infinitymud.com/docs/">fully customizable</a
-    >
+    The Infinity MUD web client features a built in game map and is{" "}
+    <a href="https://www.infinitymud.com/docs/">fully customizable</a>
     with your own alias and trigger scripts. It even works on mobile!
   </PageSection>
   <PageSection>
-    For the advanced MUD player, we also support a custom GUI for the popular <a
-      href="https://www.mudlet.org/"
-      target="_blank">Mudlet client</a
-    >, a free, cross-platform MUD client. The Infinity GUI package and map will
+    For the advanced MUD player, we also support a custom GUI for the popular{" "}
+    {/* prettier-ignore */}
+    <a href="https://www.mudlet.org/" target="_blank">Mudlet client</a>, a free,
+    cross-platform MUD client. The Infinity GUI package and map will
     automatically download after you sign in to the game.
   </PageSection>
   <PageSection>
-    Or, connect to Infinity MUD with any of your <a href="/clients"
-      >favorite MUD clients</a
-    >. Infinity MUD is ready, awaiting adventurers at: <code
-      >infinitymud.com</code
-    > port <code>4242</code>
+    Or, connect to Infinity MUD with any of your{" "}
+    <a href="/clients">favorite MUD clients</a>. Infinity MUD is ready, awaiting
+    adventurers at: <code>infinitymud.com</code> port <code>4242</code>
   </PageSection>
 
   <div class="ornate-divider" aria-hidden="true">
-    <span class="text-[#d4a24e] text-xs tracking-[0.3em] font-medieval">FINIS</span>
+    <span class="text-[#d4a24e] text-xs tracking-[0.3em] font-medieval">
+      FINIS
+    </span>
   </div>
 
   <PageSection title="Are you ready?">

@@ -21,10 +21,7 @@ const users: Record<string, User> = data.users;
 const images: GalleryImage[] = data.images;
 
 function locationSlug(location: string): string {
-  return location
-    .toLowerCase()
-    .replace(/[.,]/g, "")
-    .replace(/\s+/g, "-");
+  return location.toLowerCase().replace(/[.,]/g, "").replace(/\s+/g, "-");
 }
 
 export function getAllImages(): GalleryImage[] {
@@ -60,9 +57,7 @@ export function getImagesByLocation(locSlug: string): GalleryImage[] {
       usersInLocation.add(username);
     }
   }
-  return images.filter((img) =>
-    img.users.some((u) => usersInLocation.has(u))
-  );
+  return images.filter((img) => img.users.some((u) => usersInLocation.has(u)));
 }
 
 export function getImagesByUser(username: string): GalleryImage[] {
@@ -70,7 +65,7 @@ export function getImagesByUser(username: string): GalleryImage[] {
 }
 
 export function getUsersByLocation(
-  locSlug: string
+  locSlug: string,
 ): { username: string; user: User; image: GalleryImage }[] {
   const result: { username: string; user: User; image: GalleryImage }[] = [];
   for (const [username, user] of Object.entries(users)) {

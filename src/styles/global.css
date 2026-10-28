@@ -40,7 +40,9 @@ body {
   padding-top: 3rem;
   padding-bottom: 1rem;
   text-align: center;
-  text-shadow: 0 0 20px rgba(212, 162, 78, 0.3), 0 0 40px rgba(212, 162, 78, 0.1);
+  text-shadow:
+    0 0 20px rgba(212, 162, 78, 0.3),
+    0 0 40px rgba(212, 162, 78, 0.1);
   position: relative;
 }
 
@@ -205,9 +207,21 @@ code {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(ellipse at 20% 50%, rgba(212, 162, 78, 0.03) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 20%, rgba(100, 60, 180, 0.03) 0%, transparent 50%),
-    radial-gradient(ellipse at 50% 80%, rgba(212, 162, 78, 0.02) 0%, transparent 50%);
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(212, 162, 78, 0.03) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 80% 20%,
+      rgba(100, 60, 180, 0.03) 0%,
+      transparent 50%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(212, 162, 78, 0.02) 0%,
+      transparent 50%
+    );
 }
 
 /* --- PAGE SECTION STYLING --- */
@@ -224,7 +238,9 @@ code {
 main img,
 main picture img {
   border-radius: 4px;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), 0 0 30px rgba(212, 162, 78, 0.05);
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.4),
+    0 0 30px rgba(212, 162, 78, 0.05);
 }
 
 /* --- SCROLL ANIMATIONS --- */
@@ -233,7 +249,9 @@ main picture img {
 .js-reveal-init {
   opacity: 0;
   transform: translateY(20px);
-  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  transition:
+    opacity 0.6s ease-out,
+    transform 0.6s ease-out;
 }
 
 .js-reveal-init.visible {

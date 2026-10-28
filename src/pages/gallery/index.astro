@@ -34,39 +34,35 @@ const sortedUsernames = Object.keys(users)
   <div class="page-section-wrapper reveal">
     <h2 class="header-style section-header">Browse by Location</h2>
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mt-4">
-      {
-        locations.map((loc) => {
-          const count = getUsersByLocation(loc.slug).length;
-          return (
-            <a href={`/gallery/location/${loc.slug}`} class="location-card">
-              <span class="location-name">{loc.name}</span>
-              <span class="location-count">
-                {count} {count === 1 ? "user" : "users"}
-              </span>
-            </a>
-          );
-        })
-      }
+      {locations.map((loc) => {
+        const count = getUsersByLocation(loc.slug).length;
+        return (
+          <a href={`/gallery/location/${loc.slug}`} class="location-card">
+            <span class="location-name">{loc.name}</span>
+            <span class="location-count">
+              {count} {count === 1 ? "user" : "users"}
+            </span>
+          </a>
+        );
+      })}
     </div>
   </div>
 
   <div class="page-section-wrapper reveal">
     <h2 class="header-style section-header">Browse by User</h2>
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 mt-4">
-      {
-        sortedUsernames.map((username) => {
-          const user = users[username];
-          const count = getImagesByUser(username).length;
-          return (
-            <a href={`/gallery/user/${username}`} class="user-card">
-              <span class="user-name">{user.name}</span>
-              <span class="location-count">
-                {count} {count === 1 ? "photo" : "photos"}
-              </span>
-            </a>
-          );
-        })
-      }
+      {sortedUsernames.map((username) => {
+        const user = users[username];
+        const count = getImagesByUser(username).length;
+        return (
+          <a href={`/gallery/user/${username}`} class="user-card">
+            <span class="user-name">{user.name}</span>
+            <span class="location-count">
+              {count} {count === 1 ? "photo" : "photos"}
+            </span>
+          </a>
+        );
+      })}
     </div>
   </div>
 </InfinityMainLayout>

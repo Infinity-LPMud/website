@@ -19,11 +19,9 @@ const { breadCrumbs, title, description } = Astro.props;
     <SEOHead title={title} description={description} />
   </head>
   <body class="archive">
-    {
-      breadCrumbs && (
-        <ArchiveBreadcrumb breadCrumbs={breadCrumbs} title={title} />
-      )
-    }
+    {breadCrumbs && (
+      <ArchiveBreadcrumb breadCrumbs={breadCrumbs} title={title} />
+    )}
 
     <main class="min-h-screen">
       <div class="pt-10 text-md text-black max-w-800 mx-auto">

@@ -18,11 +18,11 @@ const oldDataDir =
 
 // Read source files
 const imagesIndex = JSON.parse(
-  readFileSync(join(oldDataDir, "images_index.json"), "utf-8")
+  readFileSync(join(oldDataDir, "images_index.json"), "utf-8"),
 );
 const locationsRaw = readFileSync(
   join(oldDataDir, "user_locations.txt"),
-  "utf-8"
+  "utf-8",
 );
 
 // Parse user locations
@@ -67,5 +67,5 @@ const outPath = join(__dirname, "..", "src", "data", "user-images.json");
 writeFileSync(outPath, JSON.stringify(output, null, 2) + "\n");
 
 console.log(
-  `Generated ${outPath}\n  ${Object.keys(users).length} users, ${images.length} images`
+  `Generated ${outPath}\n  ${Object.keys(users).length} users, ${images.length} images`,
 );

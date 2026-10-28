@@ -34,25 +34,20 @@ const usersHere = getUsersByLocation(location!);
 
   <div class="page-section-wrapper reveal">
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-      {
-        usersHere.map(({ username, user, image }) => (
-          <a
-            href={`/gallery/user/${username}`}
-            class="gallery-thumb group"
-          >
-            <div class="aspect-square overflow-hidden rounded">
-              <img
-                src={`/user-images/images/${image.filename}`}
-                alt={user.name}
-                loading="lazy"
-                decoding="async"
-                class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-              />
-            </div>
-            <p class="gallery-thumb-caption">{user.name}</p>
-          </a>
-        ))
-      }
+      {usersHere.map(({ username, user, image }) => (
+        <a href={`/gallery/user/${username}`} class="gallery-thumb group">
+          <div class="aspect-square overflow-hidden rounded">
+            <img
+              src={`/user-images/images/${image.filename}`}
+              alt={user.name}
+              loading="lazy"
+              decoding="async"
+              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
+            />
+          </div>
+          <p class="gallery-thumb-caption">{user.name}</p>
+        </a>
+      ))}
     </div>
   </div>
 </InfinityMainLayout>

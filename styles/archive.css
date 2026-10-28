@@ -4,9 +4,10 @@
    Screen resolution: 800x600
    ═══════════════════════════════════════════ */
 
-@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap");
 
-html, body {
+html,
+body {
   overflow-x: hidden;
 }
 
@@ -14,7 +15,7 @@ body {
   background-color: #003366;
   background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' xmlns='http://www.w3.org/2000/svg'%3E%3Crect width='40' height='40' fill='%23003366'/%3E%3Ccircle cx='20' cy='20' r='1' fill='%23004488' opacity='0.5'/%3E%3C/svg%3E");
   color: #ffff00;
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive, sans-serif;
+  font-family: "Comic Neue", "Comic Sans MS", cursive, sans-serif;
   margin: 0;
   padding: 0;
 }
@@ -37,7 +38,7 @@ header h1 {
   color: #000080;
   text-shadow: 2px 2px 0px #ffcc00;
   margin: 5px 0;
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  font-family: "Comic Neue", "Comic Sans MS", cursive;
   letter-spacing: 2px;
 }
 
@@ -45,7 +46,7 @@ header h1 {
 .marquee-banner {
   background: #000000;
   color: #00ff00;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   font-size: 14px;
   padding: 4px 0;
   overflow: hidden;
@@ -60,8 +61,12 @@ header h1 {
 }
 
 @keyframes marquee-scroll {
-  0% { transform: translateX(100%); }
-  100% { transform: translateX(-100%); }
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
 }
 
 /* --- CONTENT --- */
@@ -102,7 +107,7 @@ header h1 {
 }
 
 .content-container p {
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive, sans-serif;
+  font-family: "Comic Neue", "Comic Sans MS", cursive, sans-serif;
   color: #000000;
   line-height: 1.6;
 }
@@ -111,8 +116,15 @@ header h1 {
 .rainbow-hr {
   height: 4px;
   border: none;
-  background: linear-gradient(90deg,
-    #ff0000, #ff7700, #ffff00, #00ff00, #0000ff, #8b00ff, #ff0000
+  background: linear-gradient(
+    90deg,
+    #ff0000,
+    #ff7700,
+    #ffff00,
+    #00ff00,
+    #0000ff,
+    #8b00ff,
+    #ff0000
   );
   margin: 12px 0;
 }
@@ -134,7 +146,7 @@ header h1 {
 .content-container th {
   background: linear-gradient(180deg, #000080, #0000aa);
   color: #ffffff;
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  font-family: "Comic Neue", "Comic Sans MS", cursive;
   font-size: 15px;
   text-transform: uppercase;
 }
@@ -175,7 +187,7 @@ footer {
   text-align: center;
   padding: 8px;
   width: 100%;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   font-size: 12px;
   border-top: 2px groove #00ff00;
 }
@@ -186,7 +198,7 @@ footer {
   background: #000000;
   border: 2px inset #808080;
   padding: 3px 10px;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   color: #00ff00;
   font-size: 14px;
   letter-spacing: 2px;
@@ -198,8 +210,13 @@ footer {
 }
 
 @keyframes blink-anim {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
 }
 
 /* --- NEW/HOT BADGES --- */
@@ -280,7 +297,7 @@ footer {
   color: #ffff00;
   font-size: 16px;
   margin: 0 0 5px 0;
-  font-family: 'Comic Neue', 'Comic Sans MS', cursive;
+  font-family: "Comic Neue", "Comic Sans MS", cursive;
   text-transform: uppercase;
 }
 
@@ -292,7 +309,7 @@ footer {
   text-align: center;
   font-size: 12px;
   color: #00ff00;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   margin-top: 10px;
 }
 
@@ -304,7 +321,7 @@ footer {
 .content-container pre {
   background: #000000;
   color: #00ff00;
-  font-family: 'Courier New', monospace;
+  font-family: "Courier New", monospace;
   font-size: 12px;
   padding: 10px;
   border: 2px inset #404040;

@@ -27,24 +27,20 @@ const img = getImageBySlug(image!);
     </p>
   </div>
 
-  {
-    img && img.users.length > 0 && (
-      <div class="tagged-users reveal">
-        <span class="tagged-label">In this photo:</span>
-        {img.users.map((username, i) => {
-          const user = getUser(username);
-          return (
-            <>
-              <a href={`/gallery/user/${username}`}>
-                {user?.name || username}
-              </a>
-              {i < img.users.length - 1 && ", "}
-            </>
-          );
-        })}
-      </div>
-    )
-  }
+  {img && img.users.length > 0 && (
+    <div class="tagged-users reveal">
+      <span class="tagged-label">In this photo:</span>
+      {img.users.map((username, i) => {
+        const user = getUser(username);
+        return (
+          <>
+            <a href={`/gallery/user/${username}`}>{user?.name || username}</a>
+            {i < img.users.length - 1 && ", "}
+          </>
+        );
+      })}
+    </div>
+  )}
 
   <div class="page-section-wrapper reveal">
     <div class="gallery-full-image">

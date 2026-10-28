@@ -2,15 +2,20 @@
 import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
 ---
 
-<NinetySixLayout title="Quest Design" description="Macbeth's guide to MUD quest design — covering player rights, plot structure, puzzle design, difficulty balancing, and game design principles.">
+<NinetySixLayout
+  title="Quest Design"
+  description="Macbeth's guide to MUD quest design — covering player rights, plot structure, puzzle design, difficulty balancing, and game design principles."
+>
   <div class="italic">
+    {/* prettier-ignore */}
     <p class="text-black">
       Malc: This page is taken from <a
         href="http://www.lysator.liu.se/mud/questdesign.html"
         class="text-blue-500">here</a
       >.<br />
       While not everything applies to Infinity, it is still a very good guide. I
-      know Macbeth well, and he is one of the best MUD designers I've ever known.
+      know Macbeth well, and he is one of the best MUD designers I've ever
+      known.
     </p>
     <p class="text-black mb-2">
       Ellery: The text below was adapted by me for TubMud. Don't feel irritated
@@ -126,8 +131,7 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
         <p class="text-black ml-6 mb-2">
           For instance, looking inside a box finds nothing, but searching it
           does. Or consider the following dialogue (amazingly, from "Sorcerer"):
-          <pre
-            class="text-xs">
+          <pre class="text-xs">
           > unlock journal (with the small key) 
           No spell would help with that!
           > open journal (with the small key) 
@@ -377,8 +381,7 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
         start of the game, and then lower nodes represent solved puzzles. An
         arrow is drawn between two puzzles if one has to be solved before the
         other can be. For instance, a simple portion might look like:
-        <pre
-          class="text-xs">
+        <pre class="text-xs">
             Start
             /     \
            /       \
@@ -452,7 +455,6 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
       <p class="text-black ml-6 mb-2">
         So an object limit can be a blessing as well as a curse: it forces the
         designer to make the game dense. Rooms are too precious to be wasted.
-
         <div class="italic">
           Macbeth: Did I ever mention that I hated those (n+1)-rooms quests with
           nothing in them? Quantos's maze, albeit not an official quest, is
@@ -468,7 +470,6 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
           days, when a puzzle was solved, the player simply got a bar of gold
           and had one less puzzle to solve.
         </p>
-
         <p class="text-black ml-6 mb-2">
           <div class="italic">
             Macbeth: This is a bit more tricky in TubMud, with all our problems
@@ -482,15 +483,12 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
             in "Spellbreaker".
           </div>
         </p>
-
         <li class="mb-2">Mazes</li>
         <p class="text-black ml-6 mb-2">
           Almost every game contains a maze. Nothing nowadays will ever equal
           the immortal
         </p>
-
-        <pre
-          class="text-sm">
+        <pre class="text-sm">
           You are in a maze of twisty little passages, all alike.
       </pre>
         <p class="text-black ml-6 mb-2">
@@ -498,7 +496,6 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
           been done before (the ones in "Enchanter" and "Sorcerer" being fine
           examples).
         </p>
-
         <p class="text-black ml-6 mb-2">
           The point is not to make it hard and boring. The standard maze
           solution is to litter the rooms with objects in order to make the
@@ -506,20 +503,17 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
           "Zork I" being about the wittiest way of doing so. But that only makes
           a maze tediously difficult.
         </p>
-
         <p class="text-black ml-6 mb-2">
           Instead there should be an elegant quick solution: for instance a
           guide who needs to be bribed, or fluorescent arrows painted on the
           floor which can only be seen in darkness (plus a hint about darkness,
           of course).
         </p>
-
         <p class="text-black ml-6 mb-2">
           Above all, don't design a maze which appears to be a standard
           impossibly hard one: even if it isn't, a player may lose heart and
           give up rather than go to the trouble of mapping it.
         </p>
-
         <p class="text-black ml-6 mb-2">
           <div class="italic">
             Macbeth: YES. Maybe that's a personal quirk of mine, but I resent
@@ -539,18 +533,15 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
           (Trying to cross the volcano on the magic carpet in "Spellbreaker" is
           a case in point.)
         </p>
-
         <p class="text-black ml-6 mb-2">
           One reason why "Zork" held the player's attention so firmly (and why
           it took about ten times the code size, despite being slightly smaller
           than the original mainframe Adventure) was that it had a huge stock of
           usually funny responses to reasonable things which might be tried.
         </p>
-
         <p class="text-black ml-6 mb-2 text-md font-bold">
           My favourite funny response, which I can't resist reprinting here, is:
-          <pre
-            class="text-sm">
+          <pre class="text-sm">
             You are falling towards the ground, wind whipping around you.
             > east
             Down seems more likely.     "Spellbreaker"
@@ -575,8 +566,7 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
             To maintain an atmosphere throughout it's vital that the map should
             be continuous. Adventure games used to have maps like
           </p>
-          <pre
-            class="text-xs">
+          <pre class="text-xs">
             Glacier
                |
           Oriental Room  --  Fire Station
@@ -588,8 +578,7 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
             had no overall geography at all, and objects were unrelated to the
             rooms they were in. Much more believable is something like
           </p>
-          <pre
-            class="text-xs">Snowy Mountainside
+          <pre class="text-xs">Snowy Mountainside
                 \  
              Carved Tunnel
                    |
@@ -608,7 +597,6 @@ import NinetySixLayout from "../../layouts/NinetySixLayout.astro";
             nice to have a few (possibly long) loops which can be walked around,
             to prevent endless retracing of steps.
           </p>
-
           <p class="text-black ml-6 mb-2">
             If the map is very large, or if a good deal of to-and-froing is
             called for, there should be some rapid means of moving across it,
@@ -622,21 +610,18 @@ font-bold"
             Macbeth: This is VERY important in a MUD. Try to maintain
             consistency.
           </p>
-
           <li class="mb-2">The End Game</li>
           <p class="text-black ml-6 mb-2">
             Some end games are small ("Lurking Horror", or "Sorcerer" for
             instance), others large (the master game of the mainframe
             Adventure). Nonetheless almost all games have one.
           </p>
-
           <p class="text-black ml-6 mb-2">
             End games serve two purposes. Firstly they give the player a sense
             of being near to success, and can be used to culminate the plot, to
             reveal the game's secrets. This is obvious enough. But secondly they
             also serve to stop the final stage of the game from being too hard.
           </p>
-
           <p class="text-black ml-6 mb-2">
             As a designer, you don't usually want the last step to be too
             difficult; you want to give the player the satisfaction of
@@ -645,7 +630,6 @@ font-bold"
             it narrows the game, so that only a few rooms and objects are
             accessible.
           </p>
-
           <p class="text-black ml-6 mb-2">
             The most annoying thing is requiring the player to have brought a
             few otherwise useless objects with him. The player should not be
@@ -661,7 +645,6 @@ font-bold"
             winners access to the hints system at the RESTART, RESTORE or QUIT
             prompt.
           </p>
-
           <p class="text-black ml-6 mb-2 italic">
             Macbeth: Of course, this is quite different in TubMud. You'll have
             to arrange for a quest reward and guide the player back to a place

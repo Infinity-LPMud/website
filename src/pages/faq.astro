@@ -4,46 +4,51 @@ import QandA from "../components/QandA.astro";
 import InfinityMainLayout from "../layouts/InfinityMainLayout.astro";
 ---
 
-<InfinityMainLayout title="FAQ" description="Frequently asked questions about Infinity MUD — what kind of MUD it is, player killing rules, administration, hardware, and how to get involved.">
-  <script type="application/ld+json" set:html={JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What Kind of MUD Is Infinity?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Infinity started in 1992 as an LPMud running the 3.1.2 driver. It now runs on the latest stable release of LDMud 3.3.720 with a heavily modified mudlib."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does Infinity support player killing?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Infinity supports player-killing on a very limited basis, restricted to the Arena — one room in Town where anything goes. The focus is on quests and socializing."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Who makes Infinity and Why?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "The ArchWizards of Infinity keep the game running — writing rules, policing the MUD, quality controlling areas, and providing a fun environment. Contact them at infinity@infinitymud.com."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What Kind of Hardware Does Infinity Run On?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Infinity runs on a 64-bit VM running CentOS 7.9, with 4 GB RAM and 450 GB disk space. On disk, Infinity consumes approximately 1.7GB."
-        }
-      }
-    ]
-  })} />
-
+<InfinityMainLayout
+  title="FAQ"
+  description="Frequently asked questions about Infinity MUD — what kind of MUD it is, player killing rules, administration, hardware, and how to get involved."
+>
+  <script
+    type="application/ld+json"
+    set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: "What Kind of MUD Is Infinity?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Infinity started in 1992 as an LPMud running the 3.1.2 driver. It now runs on the latest stable release of LDMud 3.3.720 with a heavily modified mudlib.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Does Infinity support player killing?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Infinity supports player-killing on a very limited basis, restricted to the Arena — one room in Town where anything goes. The focus is on quests and socializing.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "Who makes Infinity and Why?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "The ArchWizards of Infinity keep the game running — writing rules, policing the MUD, quality controlling areas, and providing a fun environment. Contact them at infinity@infinitymud.com.",
+          },
+        },
+        {
+          "@type": "Question",
+          name: "What Kind of Hardware Does Infinity Run On?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Infinity runs on a 64-bit VM running CentOS 7.9, with 4 GB RAM and 450 GB disk space. On disk, Infinity consumes approximately 1.7GB.",
+          },
+        },
+      ],
+    })}
+  />
   <PageHeader title="FAQ" />
   <QandA question="What Kind of Mud Is Infinity?">
     Infinity originally started out in the beginning of 1992 as an LPMud running
@@ -91,18 +96,17 @@ import InfinityMainLayout from "../layouts/InfinityMainLayout.astro";
       <div class="mt-1">
         If you do have any comments or suggestions, you may send mail to them
         from the Post Office on the game (two west, two north, and one east from
-        the Center of Town) at arches, or send them email at <a
-          href="mailto:infinity@infinitymud.com">infinity@infinitymud.com</a
-        >
+        the Center of Town) at arches, or send them email at{" "}
+        <a href="mailto:infinity@infinitymud.com">infinity@infinitymud.com</a>
       </div>
     </div>
     <div class="mt-1">
       Most recently, the Arches have taken on the progress of refurbishing the
       mud. Obscene amounts of hours have been poured into updating mud code,
-      developing a top of the line <a href="https://www.infinitymud.com/play/">
-        custom web client</a
-      >, and squashing bugs. They do this because they hope you will enjoy this
-      game as much as they do.
+      developing a top of the line{" "}
+      <a href="https://www.infinitymud.com/play/">custom web client</a>, and
+      squashing bugs. They do this because they hope you will enjoy this game as
+      much as they do.
     </div>
 
     <div class="mt-1">The current Infinity Administration includes:</div>
